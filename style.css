@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Jomhuria&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*Determina as alterações no documento, ou seja, no site inteiro*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal
+}
+body{  /*Ele ajustou a caixa do login no centro, e ajustou a imagem no fundo do site, deixando da forma original e não ampliada, ele também colocou a imagem dando nexo com a pasta, assim a imagem aparendo em outros computadores*/
+    display: flex;   /*Ativa o flexbox*/
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(./imagens/wallpaper.jpg);
+    background-size: cover;
+    background-position: center;
+}.container{     /*Aqui foi feito a caixa transparente e a organização dela, e até mesmo o efeito de bordado*/
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(25px); /*Plano de fundo, deixando ele meio borrado*/
+}
+.container h1{        /*Aqui estamos mudando só o h1 da caixa*/
+    text-align: center;
+    font-size: 2em;
+}
+.caixa-botao{
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+    position: relative;     /*Muda a posição do elemento de acordo com a minha necessidade*/
+}
+.caixa-botao input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid;
+    border-radius: 40px;
+    outline: none;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+.caixa-botao input::placeholder{
+    color: #686767;
+}
+.caixa-botao i{  /*Nós modificamos o icon, deixando no canto só que centralizado*/
+    position: absolute;
+    right: 20px;
+    top: 25%;
+    font: 20px;
+}
+.lembrar-senha{   /*Nós usamos o display para ativar o flexbox, e para modificar o eixo principal, e usamos o space-between dá espaçamento entre os elementos*/
+    display: flex;
+    justify-content: space-between;
+}
+.lembrar-senha label input{ /*Trocamos a cor do quadradinho para branco quando confirmam*/
+    margin-right: 5px;
+    accent-color: #fff;
+}
+.lembrar-senha a{     /*Aqui trocamos a cor e tiramos o__ da ancora*/
+    text-decoration: none;
+    color: #fff;
+}
+.lembrar-senha a:hover{      /*Ele foi usado para quando o mouse ser passado em cima de "Esqueci a senha", ele ficar sublinado*/
+    text-decoration: underline;
+}
+.login{       /*Aqui nós modificamos o login deixando ele embaixo e ajustado*/
+    width: 100%;     /*O Wid e o Hei foram usados para modificar (lado e altura) a caixa do login*/
+    height: 50px;
+    background-color: #fff;  /*Fundo da caixa*/
+    border: none;   /*Sem borda*/
+    border-radius: 40px;   /*Usado só para deixar as bordas arredondadas*/
+    font-size: 1em;   /*Usado para editar o tamanho da fonte, foi usado em para que a fonte se adapte no computador e no celular*/
+    color: #333;
+    font-weight: 600;   /*É usado para deixar ela menos ou mais forte*/
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);  /*Para dar sombra*/
+    margin-top: 20px;
+    cursor: pointer;  /*Ele muda o mouse tirando ele de seta para mãozinha, ele é tipo um efeito*/
+}
+.login:hover{   /*É quando o mouse está em cima*/
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #fff;
+    transition: 0.5s;  /*Ele é tipo uma transição, por exemplo, igual transição de slide*/
+}
+.registro{      /*Usamos para dar o tamanho da fonte, deixar ele no centro e dar a marge*/
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+.registro a{
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+.registro a:hover{
+    text-decoration: underline;
+}
